@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://d3wo0psn5u6h5"]
+
+[ext_resource type="Script" uid="uid://brhef4v050p8u" path="res://scenes/enemies/resources/enemy_anim_data.gd" id="1_keebr"]
+[ext_resource type="Script" uid="uid://c7orujv5fvteu" path="res://scenes/enemies/resources/enemy_data.gd" id="2_wc6rs"]
+[ext_resource type="Resource" uid="uid://bd6xi81c3lfur" path="res://scenes/enemies/resources/slime/animation_data/idle.tres" id="2_xlvks"]
+[ext_resource type="Resource" uid="uid://dvxty73kyhnhb" path="res://scenes/enemies/resources/slime/animation_data/walk.tres" id="3_lnw47"]
+
+[resource]
+script = ExtResource("2_wc6rs")
+animations = Array[ExtResource("1_keebr")]([ExtResource("2_xlvks"), ExtResource("3_lnw47")])
+metadata/_custom_type_script = "uid://c7orujv5fvteu"

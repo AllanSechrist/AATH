@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://ghbwxocw2ukj"]
+
+[ext_resource type="Texture2D" uid="uid://dfwtow3pm38q" path="res://assets/characters/enemies/Monsters Creatures Fantasy 2/Slime/idle.png" id="1_6xk8f"]
+[ext_resource type="Script" uid="uid://uvciytkj63mh" path="res://scenes/enemies/enemy.gd" id="1_8e3ao"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8e3ao"]
+
+[sub_resource type="Animation" id="Animation_6xk8f"]
+length = 0.001
+
+[sub_resource type="Animation" id="Animation_8e3ao"]
+resource_name = "idle"
+length = 1.4
+loop_mode = 1
+step = 0.1
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_38ino"]
+_data = {
+&"RESET": SubResource("Animation_6xk8f"),
+&"idle": SubResource("Animation_8e3ao")
+}
+
+[node name="Enemy" type="CharacterBody2D" unique_id=203929398]
+script = ExtResource("1_8e3ao")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1452269549]
+texture = ExtResource("1_6xk8f")
+hframes = 14
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=578279982]
+shape = SubResource("RectangleShape2D_8e3ao")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=23851890]
+libraries/ = SubResource("AnimationLibrary_38ino")
+autoplay = &"idle"

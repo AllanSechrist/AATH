@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://bm5tdv8ugjles"]
+
+[ext_resource type="Script" uid="uid://brhef4v050p8u" path="res://scenes/enemies/resources/enemy_anim_data.gd" id="1_2125n"]
+[ext_resource type="Resource" uid="uid://cj5qms85qy0f6" path="res://scenes/enemies/resources/bat/animation_data/fly.tres" id="2_utima"]
+[ext_resource type="Script" uid="uid://c7orujv5fvteu" path="res://scenes/enemies/resources/enemy_data.gd" id="2_v4dqe"]
+
+[resource]
+script = ExtResource("2_v4dqe")
+default_animation = &"fly"
+animations = Array[ExtResource("1_2125n")]([ExtResource("2_utima")])
+metadata/_custom_type_script = "uid://c7orujv5fvteu"
