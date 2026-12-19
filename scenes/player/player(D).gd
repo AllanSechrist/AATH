@@ -2,16 +2,19 @@ extends CharacterBody2D
 class_name Player
 
 @export var speed: float = 200.0
+## Animations built from data. Hand-keyed ones in the AnimationPlayer (attack_one) are kept.
+@export var anim_data: Array[SpriteAnimData] = []
 
 @onready var sprite: Sprite2D = $Sprite2D
-@onready var anim: AnimationPlayer = $AnimationPlayer
+@onready var anim: SpriteAnimator = $AnimationPlayer
 
-#var gravity: float = ProjectSettings.get_setting("physics/2d/default_gravity")
-var gravity := 0.0 #DEBUG
+var gravity: float = ProjectSettings.get_setting("physics/2d/default_gravity")
+#var gravity := 0.0 #DEBUG
 
 var is_attacking := false
 
 func _ready() -> void:
+	anim.build(anim_data)
 	anim.animation_finished.connect(_on_animation_finished)
 
 func _physics_process(delta: float) -> void:
@@ -26,18 +29,16 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 	_update_animation(direction)
-	
+
 	if Input.is_action_just_pressed("attack") and not is_attacking:
 		is_attacking = true
-		anim.play("attack_one")
+		anim.play(&"attack_one")
 
 func _update_animation(direction: float) -> void:
 	if is_attacking:
 		return
-	var next_anim := "run" if direction != 0.0 else "idle"
-	if anim.current_animation != next_anim:
-		anim.play(next_anim)
-		
+	anim.play_if_new(&"run" if direction != 0.0 else &"idle")
+
 func _on_animation_finished(anim_name: StringName) -> void:
-	if anim_name == "attack_one":
+	if anim_name == &"attack_one":
 		is_attacking = false

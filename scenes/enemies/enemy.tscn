@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dfwtow3pm38q" path="res://assets/characters/enemies/Monsters Creatures Fantasy 2/Slime/idle.png" id="1_6xk8f"]
 [ext_resource type="Script" uid="uid://uvciytkj63mh" path="res://scenes/enemies/enemy.gd" id="1_8e3ao"]
+[ext_resource type="Script" uid="uid://d1mon7jchqs4m" path="res://scripts/components/SpriteAnimator.gd" id="3_38ino"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8e3ao"]
 
@@ -30,6 +31,8 @@ hframes = 14
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=578279982]
 shape = SubResource("RectangleShape2D_8e3ao")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=23851890]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=23851890 node_paths=PackedStringArray("sprite")]
 libraries/ = SubResource("AnimationLibrary_38ino")
 autoplay = &"idle"
+script = ExtResource("3_38ino")
+sprite = NodePath("../Sprite2D")

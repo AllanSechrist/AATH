@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="EnemyAnimData" format=3 uid="uid://cj5qms85qy0f6"]
 
-[ext_resource type="Script" uid="uid://brhef4v050p8u" path="res://scenes/enemies/resources/enemy_anim_data.gd" id="1_e887t"]
+[ext_resource type="Script" uid="uid://brhef4v050p8u" path="res://scripts/resources/sprite_animation_data.gd" id="1_e887t"]
 [ext_resource type="Texture2D" uid="uid://c1uxvact5xa4t" path="res://assets/characters/enemies/Monsters Creatures Fantasy 2/Bat/fly.png" id="2_htogp"]
 
 [resource]

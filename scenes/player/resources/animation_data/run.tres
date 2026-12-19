@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="SpriteAnimData" format=3 uid="uid://bngvblmmd2p6p"]
+
+[ext_resource type="Script" uid="uid://brhef4v050p8u" path="res://scripts/resources/sprite_animation_data.gd" id="1_5jnq2"]
+[ext_resource type="Texture2D" uid="uid://crtjhhptxsnls" path="res://assets/characters/player/Medieval Warrior Pack 3/Sprites/Run.png" id="2_fkkkv"]
+
+[resource]
+script = ExtResource("1_5jnq2")
+anim_name = &"run"
+texture = ExtResource("2_fkkkv")
+hframes = 6
+frame_count = 6
+metadata/_custom_type_script = "uid://brhef4v050p8u"

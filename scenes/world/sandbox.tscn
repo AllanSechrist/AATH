@@ -1,8 +1,11 @@
 [gd_scene format=4 uid="uid://cyng0j4c2jr45"]
 
 [ext_resource type="PackedScene" uid="uid://dmg6io5ejrvyc" path="res://scenes/player/player.tscn" id="1_ky48k"]
+[ext_resource type="Script" uid="uid://brhef4v050p8u" path="res://scripts/resources/sprite_animation_data.gd" id="2_f4x4r"]
 [ext_resource type="PackedScene" uid="uid://ghbwxocw2ukj" path="res://scenes/enemies/enemy.tscn" id="2_yhi0g"]
 [ext_resource type="Resource" uid="uid://d3wo0psn5u6h5" path="res://scenes/enemies/resources/slime/slime_data.tres" id="3_8gond"]
+[ext_resource type="Resource" uid="uid://e0a2se2v5ccf" path="res://scenes/player/resources/animation_data/idle.tres" id="3_bhmxt"]
+[ext_resource type="Resource" uid="uid://bngvblmmd2p6p" path="res://scenes/player/resources/animation_data/run.tres" id="4_5rww8"]
 [ext_resource type="Resource" uid="uid://bm5tdv8ugjles" path="res://scenes/enemies/resources/bat/bat_data.tres" id="4_8gond"]
 [ext_resource type="Texture2D" uid="uid://xvx875x0mdsb" path="res://assets/world/Tileset.png" id="5_e46mb"]
 
@@ -11,12 +14,14 @@ texture = ExtResource("5_e46mb")
 0:0/0 = 0
 0:0/0/terrain_set = 0
 0:0/0/terrain = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 0:0/0/terrains_peering_bit/right_side = 0
 0:0/0/terrains_peering_bit/bottom_right_corner = 0
 0:0/0/terrains_peering_bit/bottom_side = 0
 1:0/0 = 0
 1:0/0/terrain_set = 0
 1:0/0/terrain = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 1:0/0/terrains_peering_bit/right_side = 0
 1:0/0/terrains_peering_bit/bottom_right_corner = 0
 1:0/0/terrains_peering_bit/bottom_side = 0
@@ -25,6 +30,7 @@ texture = ExtResource("5_e46mb")
 2:0/0 = 0
 2:0/0/terrain_set = 0
 2:0/0/terrain = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 2:0/0/terrains_peering_bit/bottom_side = 0
 2:0/0/terrains_peering_bit/bottom_left_corner = 0
 2:0/0/terrains_peering_bit/left_side = 0
@@ -36,6 +42,7 @@ texture = ExtResource("5_e46mb")
 0:1/0 = 0
 0:1/0/terrain_set = 0
 0:1/0/terrain = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 0:1/0/terrains_peering_bit/right_side = 0
 0:1/0/terrains_peering_bit/bottom_right_corner = 0
 0:1/0/terrains_peering_bit/bottom_side = 0
@@ -44,6 +51,7 @@ texture = ExtResource("5_e46mb")
 1:1/0 = 0
 1:1/0/terrain_set = 0
 1:1/0/terrain = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 1:1/0/terrains_peering_bit/right_side = 0
 1:1/0/terrains_peering_bit/bottom_right_corner = 0
 1:1/0/terrains_peering_bit/bottom_side = 0
@@ -55,6 +63,7 @@ texture = ExtResource("5_e46mb")
 2:1/0 = 0
 2:1/0/terrain_set = 0
 2:1/0/terrain = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 2:1/0/terrains_peering_bit/bottom_side = 0
 2:1/0/terrains_peering_bit/bottom_left_corner = 0
 2:1/0/terrains_peering_bit/left_side = 0
@@ -67,12 +76,14 @@ texture = ExtResource("5_e46mb")
 0:2/0 = 0
 0:2/0/terrain_set = 0
 0:2/0/terrain = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 0:2/0/terrains_peering_bit/right_side = 0
 0:2/0/terrains_peering_bit/top_side = 0
 0:2/0/terrains_peering_bit/top_right_corner = 0
 1:2/0 = 0
 1:2/0/terrain_set = 0
 1:2/0/terrain = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 1:2/0/terrains_peering_bit/right_side = 0
 1:2/0/terrains_peering_bit/left_side = 0
 1:2/0/terrains_peering_bit/top_left_corner = 0
@@ -81,6 +92,7 @@ texture = ExtResource("5_e46mb")
 2:2/0 = 0
 2:2/0/terrain_set = 0
 2:2/0/terrain = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 2:2/0/terrains_peering_bit/left_side = 0
 2:2/0/terrains_peering_bit/top_left_corner = 0
 2:2/0/terrains_peering_bit/top_side = 0
@@ -110,6 +122,7 @@ texture = ExtResource("5_e46mb")
 4:5/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_6i381"]
+physics_layer_0/collision_layer = 1
 terrain_set_0/mode = 0
 terrain_set_0/terrain_0/name = "Ground"
 terrain_set_0/terrain_0/color = Color(0.71864444, 0, 0.26262972, 1)
@@ -119,6 +132,7 @@ sources/0 = SubResource("TileSetAtlasSource_g3o7t")
 
 [node name="Player" parent="." unique_id=1164265623 instance=ExtResource("1_ky48k")]
 position = Vector2(234, 150)
+anim_data = Array[ExtResource("2_f4x4r")]([ExtResource("3_bhmxt"), ExtResource("4_5rww8")])
 
 [node name="Slime" parent="." unique_id=203929398 instance=ExtResource("2_yhi0g")]
 position = Vector2(380, 152)

@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="EnemyAnimData" format=3 uid="uid://bd6xi81c3lfur"]
 
-[ext_resource type="Script" uid="uid://brhef4v050p8u" path="res://scenes/enemies/resources/enemy_anim_data.gd" id="1_20lo2"]
+[ext_resource type="Script" uid="uid://brhef4v050p8u" path="res://scripts/resources/sprite_animation_data.gd" id="1_20lo2"]
 [ext_resource type="Texture2D" uid="uid://dfwtow3pm38q" path="res://assets/characters/enemies/Monsters Creatures Fantasy 2/Slime/idle.png" id="2_tsh8f"]
 
 [resource]

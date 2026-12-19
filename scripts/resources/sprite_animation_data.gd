@@ -1,4 +1,4 @@
-class_name EnemyAnimData
+class_name SpriteAnimData
 extends Resource
 
 @export var anim_name: StringName = &"idle"

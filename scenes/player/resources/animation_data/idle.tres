@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="SpriteAnimData" format=3 uid="uid://e0a2se2v5ccf"]
+
+[ext_resource type="Script" uid="uid://brhef4v050p8u" path="res://scripts/resources/sprite_animation_data.gd" id="1_3l38j"]
+[ext_resource type="Texture2D" uid="uid://c4bojspv21o28" path="res://assets/characters/player/Medieval Warrior Pack 3/Sprites/Idle.png" id="2_8cdig"]
+
+[resource]
+script = ExtResource("1_3l38j")
+texture = ExtResource("2_8cdig")
+hframes = 10
+frame_count = 10
+metadata/_custom_type_script = "uid://brhef4v050p8u"
